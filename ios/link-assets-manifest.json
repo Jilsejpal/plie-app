@@ -1,0 +1,33 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/HankenGrotesk-Bold.ttf",
+      "sha1": "dc0caf0b137ddcf6664d8872c40337199029a99c"
+    },
+    {
+      "path": "src/assets/fonts/HankenGrotesk-Regular.ttf",
+      "sha1": "546e92295af1fb68eed3e8f7624ac52e6e5f7975"
+    },
+    {
+      "path": "src/assets/fonts/HankenGrotesk-SemiBold.ttf",
+      "sha1": "ce507c2f4e75dab5aeb6f4130463bd30affcea0f"
+    },
+    {
+      "path": "src/assets/fonts/Inter-Bold.ttf",
+      "sha1": "fab9414a326d09d084a6f30dbfd1538e2362500b"
+    },
+    {
+      "path": "src/assets/fonts/Inter-Medium.ttf",
+      "sha1": "6b6d03f2a9b952dd9e388f68ff66462a91d272be"
+    },
+    {
+      "path": "src/assets/fonts/Inter-Regular.ttf",
+      "sha1": "ca17ea9626f1902bb82fbb20119f72ed7e2ec358"
+    },
+    {
+      "path": "src/assets/fonts/Inter-SemiBold.ttf",
+      "sha1": "24c00f13bb8af322691c91fd0e3ef21d18dc8f96"
+    }
+  ]
+}
